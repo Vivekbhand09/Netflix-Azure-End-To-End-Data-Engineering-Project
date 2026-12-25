@@ -1,6 +1,6 @@
 # 🎬 Netflix Titles: End-to-End Azure Lakehouse Platform
 
-### From CSV files on GitHub to business-ready Gold tables, built on a metadata-driven medallion architecture.
+Architected a metadata-driven Azure lakehouse that turns raw Netflix data into analytics-ready Gold tables, using ADF, ADLS Gen2, Databricks Auto Loader, Delta Lake, DLT and Unity Catalog, with medallion layering, incremental ingestion, orchestrated multi-job workflows and keyless, governed storage access.
 
 ![Azure](https://img.shields.io/badge/☁️_Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Data Factory](https://img.shields.io/badge/🏭_Data_Factory-0062AD?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -14,12 +14,6 @@
 ![Python](https://img.shields.io/badge/🐍_Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Medallion](https://img.shields.io/badge/🥉🥈🥇_Medallion-8A2BE2?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/🌿_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 🧭 Navigate
-
-[Summary](#-project-summary) · [Architecture](#️-solution-architecture) · [Foundation](#️-phase-1-azure-foundation) · [Ingestion](#-phase-2-metadata-driven-ingestion-with-adf) · [Governance](#-phase-3-governance-and-secure-access) · [Bronze](#-phase-4-bronze-incremental-load-with-auto-loader) · [Silver](#-phase-5-silver-parameterised-transformation) · [Gold](#-phase-6-gold-streaming-tables-with-dlt) · [Orchestration](#-end-to-end-orchestration) · [Roadmap](#-roadmap) · [Learnings](#-what-i-learned)
 
 ---
 

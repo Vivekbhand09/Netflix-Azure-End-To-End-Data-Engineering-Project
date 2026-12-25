@@ -246,6 +246,8 @@ df.writeStream\
 
 ## 🥈 Phase 5: Silver, Parameterised Transformation
 
+![Project Screenshot](Utils/cluster.png)
+
 ### 5.1 One notebook, four datasets
 
 `2_silver` takes its source and target from widgets:
@@ -287,7 +289,7 @@ flowchart LR
     A[1_autoloader] --> L[3_lookupLocations] --> FE[🔁 For each<br/>2_silver] --> N[▶️ Run job<br/>Silver_Transformations]
 ```
 
-![Project Screenshot](bronze/adf.png)
+![Project Screenshot](Utils/bronze.png)
 
 ### 5.3 Job: `Silver_Transformations`
 

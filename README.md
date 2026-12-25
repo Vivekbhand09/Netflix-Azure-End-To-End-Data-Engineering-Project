@@ -37,8 +37,6 @@ This platform turns raw Netflix CSV files into curated tables for business repor
 | `netflix_countries` | Country | GitHub → ADF → Bronze |
 | `netflix_directors` | Director | GitHub → ADF → Bronze |
 
-**Data origin:** [Tableau Public sample data](https://public.tableau.com/app/learn/sample-data)
-**Files fetched from:** [anshlambagit/Netflix_Azure_Data_Engineering_Project](https://github.com/anshlambagit/Netflix_Azure_Data_Engineering_Project)
 
 ---
 

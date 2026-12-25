@@ -1,0 +1,16 @@
+{
+	"name": "adf-netflix-viv",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a91675a1-dff7-4c82-95c7-3e75e7b3d709",
+		"tenantId": "1501968e-6293-4424-b8d9-16fb7762b2cd"
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"name": "datalake_conn",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://vivstandardisedzone.dfs.core.windows.net/",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEVERkFFQTQ3LUVBREMtNEUyRS1CMTc4LUZFOEY3NjgwRTBGRl9kODQxODk3Mi1kMjFlLTQ2NzctYjRlMC1hMmVhYWE4NzY3N2MiDQp9"
+		}
+	}
+}

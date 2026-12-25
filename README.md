@@ -118,6 +118,8 @@ flowchart LR
     C -->|yes| F[🔁 ForEach<br/>FetchAllFiles] --> CP[📋 Copy Github Data]
 ```
 
+![Project Screenshot](Utils/adf.png)
+
 | Step | Activity | What it does |
 |---|---|---|
 | 1 | **Web** (GET) | Requests the GitHub source folder |
@@ -148,6 +150,7 @@ Source file name  : @item().file_name
 Sink folder       : @dataset().folder_name
 Sink file         : @dataset().file_name
 ```
+
 
 <details>
 <summary>🔬 <b>Deep dive: ADF execution internals</b></summary>
@@ -284,6 +287,8 @@ flowchart LR
     A[1_autoloader] --> L[3_lookupLocations] --> FE[🔁 For each<br/>2_silver] --> N[▶️ Run job<br/>Silver_Transformations]
 ```
 
+![Project Screenshot](bronze/adf.png)
+
 ### 5.3 Job: `Silver_Transformations`
 
 A weekday check controls whether the full transformation runs. It runs on **Sundays**; other days take the False branch.
@@ -303,6 +308,8 @@ flowchart LR
     CO --> P
     D --> P
 ```
+
+![Project Screenshot](Utils/silver.png)
 
 The five transformation notebooks run **in parallel**, which shortens the total runtime.
 
@@ -331,6 +338,8 @@ targetfolder    : {{input.targetfolder}}
 ## 🥇 Phase 6: Gold, Streaming Tables with DLT
 
 `GOLD_ETL_PIPELINE` loads all five Silver datasets into **streaming tables** in the Gold layer.
+
+![Project Screenshot](Utils/gold.png)
 
 | Why DLT | Benefit |
 |---|---|
